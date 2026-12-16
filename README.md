@@ -18,7 +18,7 @@ and the pre-specification texts are in Indonesian.
    `results_<exp>.json` (stored logits per seed and condition) and the CSV files in `Hasil/`.
 3. `python Kode_analisis/tw_split.py <TW csv> e10_data` builds the Twitter split used by E10 (data steps below).
 4. `python Kode_analisis/posthoc_decision_rules.py <folder with results_*.json> Hasil` rebuilds Table IX
-   (`oprule_ringkasan.csv`). The JSON files are not in this repository (size); the summary CSVs are.
+   (`oprule_ringkasan.csv`). The JSON files (stored test-set logits) are not in the repository; they are available from the author on request. The summary CSVs are.
 5. `python Kode_analisis/audit_tw.py Hasil/audit_TW/TW_audit_tiga_penilai_tanpa_teks.csv` reproduces the
    label-audit statistics.
 
@@ -29,7 +29,7 @@ and the pre-specification texts are in Indonesian.
 - Bootstrap intervals, Holm correction and the early-exit criterion are defined in the manuscript and in the pre-specifications.
 
 ## Data (not redistributed)
-- **Malay news corpus:** github.com/asrafulsyifaa/Malay-Dataset, commit `87c0562` (7 Jan 2026), accessed 14 Dec 2026; MD5 `a27decd1284e5735ce6ec96155c46bcc`.
+- **Malay news corpus:** github.com/malaysia-ai/malaysian-dataset, file `sentiment/news-sentiment/sentiment-data-v2.csv`, commit `87c0562` (7 Jan 2026), accessed 14 Dec 2026. The experiments used a byte-identical copy from github.com/asrafulsyifaa/Malay-Dataset; MD5 `a27decd1284e5735ce6ec96155c46bcc`.
 - **Indonesian tweets (TW):** Ferdiana et al., JNTETI 8(4), 2019; github.com/ridife/dataset-idsa, commit `ad6726e` (6 Mar 2019), accessed 14 Dec 2026; MD5 `b0b65e1cabc8cb24f58fceb24323d0fa`. The repository has no licence, so the texts are not included here.
 - **NusaX** (Winata et al., 2023) and **ID-SMSA**: download from the original sources and respect their licences.
 
