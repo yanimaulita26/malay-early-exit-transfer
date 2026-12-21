@@ -10,7 +10,7 @@ and the pre-specification texts are in Indonesian.
 | `Praregistrasi/` | Dated pre-specifications (Indonesian), written before each experiment was run. Do not edit. Experiment 4 (E9) has no pre-specification date. |
 | `Eksprimen/` | One Colab notebook per experiment (training + evaluation): E2c = Exp 1, E6 = Exp 2, E7 = Exp 3, E9 = Exp 4, E10 = Exp 5, E6M = sensitivity analysis. |
 | `Hasil/` | Summary CSV files behind the tables (see `Hasil/README.md`). |
-| `Kode_analisis/` | Scripts that need no GPU: TW split, post hoc decision rules (Table IX), TW label audit. |
+| `kode_analisis/` | Scripts that need no GPU: TW split, post hoc decision rules (Table IX), TW label audit. |
 
 ## Order of running
 1. Read the pre-specification of the experiment (`Praregistrasi/`).
