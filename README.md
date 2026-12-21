@@ -38,7 +38,7 @@ and the pre-specification texts are in Indonesian.
   scikit-learn 1.6.1, scipy 1.16.3, numpy 2.4.6, pandas 2.2.3. Colab updates its libraries over time, so these may differ
   slightly from the versions present when the experiments were trained (Oct–Dec 2026); they were not logged at that time.
 - The notebooks install `transformers scikit-learn scipy accelerate sentencepiece` without pinned versions.
-- Analysis scripts in `kode_analisis/` were run and checked with Python 3.13, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1 (`requirements.txt`).
+- Analysis scripts in `kode_analisis/` were run and checked with Python 3.13, numpy 2.5.3, pandas 3.0.5, scikit-learn 1.9.1 (`kode_analisis/requirements.txt`).
 
 ## Notes and limits
 - Table IX is exploratory and was designed after the results were known.
