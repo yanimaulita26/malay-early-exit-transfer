@@ -1,0 +1,5 @@
+H-E1 (kegagalan terulang pada seed baru): 1/10 seed punya sedikitnya satu kondisi gagal pada aturan awal (theta=0,8); Wilson 95% [0.02, 0.40] -> TIDAK DIDUKUNG
+H-E2 (mekanisme; sel, bergantung antar-kondisi satu seed): layer keluar terbanyak berakurasi-validasi tingkat acak pada 3/3 sel gagal dan 0/27 sel tidak gagal -> DIDUKUNG
+H-E3 (R1 aman): 0/10 seed gagal; batas bawah CI akurasi >= -3 poin pada 3/3 kondisi -> AMAN
+H-E3 (R1 berguna): penghematan rata-rata NX80: 3%, NX381: 7%, TW381: 8% -> <25% pada sedikitnya satu kondisi
+KESIMPULAN: KEGAGALAN TIDAK TEREPLIKASI pada seed baru: laporkan sebagai ketidakstabilan seed pada run E10 (tingkat dengan CI).
