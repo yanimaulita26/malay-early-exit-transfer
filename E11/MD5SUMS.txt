@@ -1,0 +1,10 @@
+0c1748a8d82264859b658509409bc0b3  Eksperimen_E11_Konfirmasi_XLMR.ipynb
+b7a51818276f7a8678b4f456b9031421  e11_analyze.py
+2e183107fb44a34f535ba8d66531fa44  e11_keputusan.txt
+ab2dc6422657a266c4e685a5d5e511a2  e11_out.zip
+80d64592506fcf24dfafe51c2049606d  e11_ringkasan.csv
+168aafd811d2bfaf9898555110d47314  e11_run.py
+9b262a435797cb94a147adc03f48b616  e11_sel.csv
+e0f682bc8ef3e32e5ea8846af6329eee  e2c_core.py
+fb9fc62a73adc99023a8f3bff5b19ac4  prereg_e11.md
+5a577f761170a19a8064374cc793e188  test_analyze.py
