@@ -1,0 +1,14 @@
+{
+ "bahasa": {
+  "model": "mesolitica/bert-base-standard-bahasa-cased",
+  "vocab": 32000,
+  "unk_pct": 0.0,
+  "tok_per_text": 21.183333333333334
+ },
+ "indobert": {
+  "model": "indobenchmark/indobert-base-p1",
+  "vocab": 50000,
+  "unk_pct": 0.014265335235378032,
+  "tok_per_text": 23.366666666666667
+ }
+}
