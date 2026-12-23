@@ -32,7 +32,7 @@ Do two BERT-base encoders pretrained on Malay or Indonesian text, fine-tuned on 
 ## Timeline and what it can and cannot show
 
 1. The specification (`prereg_e12.md`) was written by the authors on 21 December 2026, before the models were trained.
-2. The notebook was run afterwards. Run date: [23 Des 2026].
+2. The notebook was run afterwards. Run date: [22 December 2026].
 3. The files in this folder were uploaded to GitHub after the run. Git history therefore shows the upload date, not the date the specification was frozen. The specification is not registered with OSF or any independent registry; the manuscript says "specified by the authors, not independently registered".
 4. Amendments are listed in `prereg_e12.md`, section 9, and are summarised here:
    - Amendment 1: the planned five paired seeds became three (42, 123, 2024) because the XLM-R E6M reference file holds only those seeds. The decision was made when the analysis stopped at the seed-completeness check, before any contrast was computed. Model result files already existed at that point; contrasts did not. Contrasts between EM and EI still use five seeds.
